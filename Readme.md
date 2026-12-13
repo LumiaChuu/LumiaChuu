@@ -32,7 +32,14 @@ Saya seorang developer yang masih banyak belajar, meracik kode seperti ramuan si
 ### 🌟 **Featured Grimoires (Pinned Repos)**
 | 📂 Repository | 🛠️ Tech | 📝 Description |
 | :--- | :--- | :--- |
+| **[LumiAI](https://github.com/LumiaChuu/LumiAI)** | `AI/LLM` | Lumi AI (IDOL CHATBOT ✨) - *Source code private* |
+| **[OroraissNET](https://github.com/LumiaChuu/OroraissNET)** | `JavaScript` | Personal website 🌐 |
+| **[LumiSHOP](https://github.com/LumiaChuu/LumiSHOP)** | `JavaScript` | Coffee shop website ☕ |
+| **[MegumiKato](https://github.com/LumiaChuu/MegumiKato)** | `CSS` | About my Main Heroin 💖 |
 | **[Haegel3D.github.io](https://github.com/LumiaChuu/Haegel3D.github.io)** | `3D / Web` | 3D simulation website 🌐 |
+| **[kohuSPL](https://github.com/LumiaChuu/kohuSPL)** | `Simulation` | Solar panel application ☀️ |
+| **[LumiCONVERTER](https://github.com/LumiaChuu/LumiCONVERTER)** | `Tools` | Converter for file formats 🔄 |
+| **[Lumi_wiki-japanese-culture-pop-anime-Wikipedia-](https://github.com/LumiaChuu/Lumi_wiki-japanese-culture-pop-anime-Wikipedia-)** | `Wiki` | Japanese culture & anime Wikipedia 📚 |
 
 ---
 
