@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00FFAA&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Dimas+Ramadhan;Fullstack+Alchemist+%26+AI+Mech+Pilot;Welcome+to+my+Digital+Realm!+(%E2%9C%BF%EF%B8%8F%E2%9C%BF)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00FFAA&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Ororaiss;Fullstack+Alchemist+%26+AI+Mech+Pilot;Welcome+to+my+Digital+Realm!+(%E2%9C%BF%EF%B8%8F%E2%9C%BF)" alt="Typing SVG" />
 </div>
 
-### 🧙‍♂️ **Dimas Ramadhan A.K.A LumiaChuu**
+### 🧙‍♂️ **Ororaiss A.K.A LumiaChuu**
 > *"My code speaks louder than words... but my keyboard is even louder during late-night coding crunches!"* **(๑˃ᴗ˂)ﻭ**
 
 Saya seorang developer yang masih banyak belajar, meracik kode seperti ramuan sihir, dan memiloti mekanisasi AI. Mohon bimbingannya, Senpai! 🚀
