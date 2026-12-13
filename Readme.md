@@ -32,7 +32,6 @@ Saya seorang developer yang masih banyak belajar, meracik kode seperti ramuan si
 ### 🌟 **Featured Grimoires (Pinned Repos)**
 | 📂 Repository | 🛠️ Tech | 📝 Description |
 | :--- | :--- | :--- |
-| **[LumiAIProject](https://github.com/LumiaChuu/LumiAIProject)** | `AI/LLM` | Lumi AI (IDOL CHATBOT ✨) - Showcase & Docs |
 | **[MegumiKatoPublic](https://github.com/LumiaChuu/MegumiKatoPublic)** | `CSS` | About my Main Heroin 💖 |
 | **[LumiSHOPPublic](https://github.com/LumiaChuu/LumiSHOPPublic)** | `JavaScript` | Coffee shop website ☕ |
 | **[Haegel3D.github.io](https://github.com/LumiaChuu/Haegel3D.github.io)** | `3D / Web` | 3D simulation website 🌐 |
