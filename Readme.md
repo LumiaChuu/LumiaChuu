@@ -43,7 +43,11 @@
 
 ### 🌸 MEET LUMI — ルミちゃん
 
-<img src="assets/lumi-mascot.svg" width="190" alt="Lumi, the lavender-haired Tokyo Midnight Radio mascot" />
+<img src="assets/lumi-mascot.svg" width="280" alt="Lumi, the lavender-haired Tokyo Midnight Radio mascot with her cat companion" />
+
+**LUMI / ルミちゃん** · Midnight Radio Host · AI Companion
+
+*Lavender hair, neon headphones, one tiny cat, and a heart full of curiosity.*
 
 **Lumi** — your midnight radio companion.
 
