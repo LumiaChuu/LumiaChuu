@@ -81,6 +81,31 @@
 | 🛠️ Crafting | Turn curious ideas into useful apps and tools | 🔄 |
 | 🌸 Side Quest | Pixel art, anime aesthetics & retro game worlds | ♡ |
 
+## 🏆 ACHIEVEMENT HUNT — 実績ハンター
+
+<div align="center">
+
+<a href="https://github.com/LumiaChuu?tab=achievements">
+  <img src="https://img.shields.io/badge/OPEN_TROPHY_ROOM-GitHub_Achievements-ff72c6?style=for-the-badge&logo=github&logoColor=white&labelColor=17152b" alt="Open LumiaChuu GitHub achievements" />
+</a>
+
+**MISSION: Turn real contributions into rare drops.**
+
+</div>
+
+| Rank | Achievement quest | How to progress |
+|:--|:--|:--|
+| 🦈 | **Pull Shark** | Get meaningful pull requests merged; work toward the next tier. |
+| 🤝 | **Pair Extraordinaire** | Collaborate with another developer and co-author a commit in a merged PR. |
+| 🧠 | **Galaxy Brain** | Help people in GitHub Discussions; earn accepted answers. |
+| ⭐ | **Starstruck** | Build something useful enough that people choose to star it. |
+| ⚡ | **Quickdraw** | Be responsive when closing an issue or PR that is no longer needed. |
+| 🎲 | **YOLO** | Ship a small, safe change in your own project when review is not needed. |
+
+<sub>These are real GitHub achievement goals, not claimed unlocks. GitHub awards achievements automatically and does not publish every eligibility rule; check the trophy room for the authoritative status.</sub>
+
+---
+
 ## 💾 CARTRIDGE COLLECTION — 開発プロジェクト
 
 <div align="center">
