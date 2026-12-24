@@ -1,57 +1,58 @@
 <div align="center">
 
-<img src="assets/banner-citypop.jpg" width="100%" alt="Tokyo city pop inspired retro anime banner" />
+<img src="assets/lumia-midnight-radio.svg" width="100%" alt="LumiaChuu — Tokyo Midnight Radio 83.5 FM retro Japan banner" />
+
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&pause=1000&color=FF8BD8&center=true&vCenter=true&width=780&lines=%3E+WELCOME+TO+MY+LITTLE+ARCADE;%3E+CODE+%2F+CREATE+%2F+DREAM+%2F+REPEAT;%3E+ようこそ+%E2%80%94+TOKYO+MIDNIGHT+RADIO" alt="Animated retro radio greeting" />
+
+<img src="https://img.shields.io/badge/◉_ON_AIR-83.5_FM-ff72c6?style=for-the-badge&labelColor=17152b" alt="On air 83.5 FM" />
+<img src="https://img.shields.io/badge/CLASS-FULLSTACK_ALCHEMIST-8deaff?style=for-the-badge&labelColor=17152b" alt="Fullstack alchemist" />
+<img src="https://img.shields.io/badge/BASE-INDONESIA-ffe6ba?style=for-the-badge&labelColor=17152b" alt="Indonesia" />
 
 <br />
-
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&color=FF6B9D&center=true&vCenter=true&width=820&lines=%3E%3E+TOKYO+MIDNIGHT+RADIO+83.5+FM;%3E%3E+CODE+%2F+CREATE+%2F+REPEAT;%3E%3E+ようこそ+%E2%80%94+WELCOME+TO+MY+ARCADE" alt="Tokyo Midnight Radio typing banner" />
-
-<br />
-
-<img src="https://img.shields.io/badge/◉_ON_AIR-83.5_FM-ff6b9d?style=for-the-badge&labelColor=17152b" alt="On air 83.5 FM" />
-<img src="https://img.shields.io/badge/CLASS-FULLSTACK_ALCHEMIST-7bdff2?style=for-the-badge&labelColor=17152b" alt="Fullstack alchemist" />
-<img src="https://img.shields.io/badge/LOCATION-INDONESIA-f7d794?style=for-the-badge&labelColor=17152b" alt="Indonesia" />
-
-<br /><br />
 
 **コードと夢の交差点 · Where code meets midnight dreams.**
 
-*Developer • AI tinkerer • Anime & City Pop enjoyer*
+*Developer · Creator · AI tinkerer · Anime & City Pop enjoyer*
 
 </div>
 
 ---
 
-## 🎮 PLAYER PROFILE — プレイヤー情報
-
 <table>
 <tr>
-<td width="55%">
+<td width="58%" valign="top">
+
+## 🎮 PLAYER PROFILE — プレイヤー情報
 
 ```text
-╔══════════════════════════════════╗
-║       CHARACTER DATABASE         ║
-╠══════════════════════════════════╣
-║ NAME    : LumiaChuu / Ororaiss   ║
-║ CLASS   : Fullstack Alchemist    ║
-║ ROLE    : AI Mech Pilot          ║
-║ LEVEL   : 01 ━━━━━━━━━━━ 99      ║
-║ GEAR    : JS · Kotlin · AI / LLM ║
-║ PASSION : Building Lumi          ║
-║ STATUS  : ONLINE / 受信中...      ║
-╚══════════════════════════════════╝
+╭────────────────────────────────────╮
+│       CHARACTER DATABASE           │
+├────────────────────────────────────┤
+│ NAME    : LumiaChuu / Ororaiss     │
+│ CLASS   : Fullstack Alchemist      │
+│ ROLE    : AI Mech Pilot            │
+│ LEVEL   : 01 ━━━━━━━━━━━━━━━ 99    │
+│ GEAR    : JS · Kotlin · AI / LLM   │
+│ QUEST   : Build Lumi's world       │
+│ STATUS  : ONLINE / 受信中...        │
+╰────────────────────────────────────╯
 ```
 
 </td>
-<td width="45%" align="center">
+<td width="42%" valign="middle" align="center">
 
-
-**CURRENT MOOD**
+### 🌸 CURRENT MOOD
 
 🌃 Tokyo after dark  
 ☕ Coffee.exe running  
 📼 VHS signal stable  
-✨ Building something cute
+🎧 City Pop on repeat  
+✨ Making dreams real
+
+<br />
+
+*「今夜も、コードを書こう。」*  
+*Let's write some code tonight.*
 
 </td>
 </tr>
@@ -59,44 +60,31 @@
 
 > 📻 **83.5 FM — MIDNIGHT TRANSMISSION**
 >
-> Tempat kode, anime, eksperimen AI, dan City Pop bertemu di bawah lampu neon.  
-> *今夜も、コードを書こう。 — Let's write some code tonight.*
-
-## 📼 NOW PLAYING — ミッドナイト・ミックス
-
-<div align="center">
-
-```text
-       .--------------------------------.
-       |  TOKYO NIGHT DRIVE     SIDE A  |
-       |                                |
-       |  ▶ CITY LIGHTS & PIXEL DREAMS  |
-       |  ▷ AI / LLM EXPERIMENTS        |
-       |  ▷ LATE NIGHT DEBUGGING        |
-       |                                |
-       |  [REW] [PLAY] [STOP] [FF]      |
-       '--------------------------------'
-```
-
-</div>
+> Selamat datang di sudut internet kecilku. Di sini kode, anime, eksperimen AI, dan mimpi-mimpi tengah malam bertemu di bawah lampu neon Tokyo.
 
 ## ⚔️ QUEST LOG — メインクエスト
 
-- 🧠 **TRAINING ARC** — Exploring Generative AI, LLMs, and local inference.
-- 🚀 **MAIN QUEST** — Building **Lumi**, an AI companion and its ecosystem.
-- 🛠️ **CRAFTING** — Turning ideas into useful apps, tools, and experiments.
-- 🎨 **SIDE QUEST** — Pixel art, anime aesthetics, retro games, and UI design.
+| Quest | Mission | Status |
+|:--|:--|:--:|
+| 🧠 Training Arc | Explore Generative AI, LLMs & local inference | 🔄 |
+| 🚀 Main Quest | Build **Lumi**, an AI companion and its ecosystem | ⭐ |
+| 🛠️ Crafting | Turn curious ideas into useful apps and tools | 🔄 |
+| 🌸 Side Quest | Pixel art, anime aesthetics & retro game worlds | ♡ |
 
 ## 💾 CARTRIDGE COLLECTION — 開発プロジェクト
 
-| Cartridge | Tech / Genre | Mission |
+<div align="center">
+
+| Cartridge | Tech | What it does |
 |:--|:--|:--|
-| [Lumi-chan-llm](https://github.com/LumiaChuu/Lumi-chan-llm) | Kotlin · llama.cpp | Offline AI companion for Android |
-| [lumi-rpg](https://github.com/LumiaChuu/lumi-rpg) | Phaser 3 | Pixel-art fantasy RPG starring Lumi |
-| [OroraissNET](https://github.com/LumiaChuu/OroraissNET) | JavaScript · Vercel | Personal corner of the internet |
-| [Haegel3D.github.io](https://github.com/LumiaChuu/Haegel3D.github.io) | 3D · Web | Interactive 3D simulations |
-| [LumiCONVENTER](https://github.com/LumiaChuu/LumiCONVENTER) | Tools | File format conversion utilities |
-| [LumiAI](https://github.com/LumiaChuu/LumiAI) | AI / LLM | Private AI project vault |
+| [**Lumi-chan-llm**](https://github.com/LumiaChuu/Lumi-chan-llm) | `Kotlin · llama.cpp` | Offline AI companion for Android |
+| [**lumi-rpg**](https://github.com/LumiaChuu/lumi-rpg) | `Phaser 3` | Pixel-art fantasy RPG starring Lumi |
+| [**OroraissNET**](https://github.com/LumiaChuu/OroraissNET) | `JavaScript · Vercel` | Personal corner of the internet |
+| [**Haegel3D.github.io**](https://github.com/LumiaChuu/Haegel3D.github.io) | `3D · Web` | Interactive 3D simulations |
+| [**LumiCONVENTER**](https://github.com/LumiaChuu/LumiCONVENTER) | `Tools` | File format conversion utilities |
+| [**LumiAI**](https://github.com/LumiaChuu/LumiAI) | `AI · LLM` | Private AI project vault |
+
+</div>
 
 ## 🧰 TECH ARSENAL — 使用技術
 
@@ -110,12 +98,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=LumiaChuu&show_icons=true&hide_border=true&bg_color=17152b&title_color=ff6b9d&icon_color=7bdff2&text_color=f4eaff&rank_icon=github" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LumiaChuu&layout=compact&hide_border=true&bg_color=17152b&title_color=7bdff2&text_color=f4eaff" height="170" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=LumiaChuu&show_icons=true&hide_border=true&bg_color=17152b&title_color=ff72c6&icon_color=8deaff&text_color=f4eaff&rank_icon=github" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LumiaChuu&layout=compact&hide_border=true&bg_color=17152b&title_color=8deaff&text_color=f4eaff" height="170" alt="Top languages" />
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=LumiaChuu&hide_border=true&background=17152b&ring=ff6b9d&fire=f7d794&currStreakLabel=7bdff2&sideLabels=f4eaff&dates=aaa0c8&currStreakNum=f7d794&sideNums=ff6b9d" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=LumiaChuu&hide_border=true&background=17152b&ring=ff72c6&fire=ffe6ba&currStreakLabel=8deaff&sideLabels=f4eaff&dates=aaa0c8&currStreakNum=ffe6ba&sideNums=ff72c6" alt="GitHub contribution streak" />
 
 </div>
 
@@ -123,7 +111,7 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=LumiaChuu&style=for-the-badge&color=ff6b9d&label=RADIO+LISTENERS" alt="Profile visitors" />
+<img src="https://komarev.com/ghpvc/?username=LumiaChuu&style=for-the-badge&color=ff72c6&label=RADIO+LISTENERS" alt="Profile visitors" />
 
 <br /><br />
 
