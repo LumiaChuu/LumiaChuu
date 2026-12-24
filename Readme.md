@@ -1,105 +1,126 @@
 <div align="center">
 
-<img src="assets/banner-citypop.jpg" width="100%" alt="City Pop 80s retro anime banner" />
+<img src="assets/lumia-midnight-radio.svg" width="100%" alt="LumiaChuu — Tokyo Midnight Radio 83.5 FM retro Japan banner" />
+
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&pause=1000&color=FF8BD8&center=true&vCenter=true&width=780&lines=%3E+WELCOME+TO+MY+LITTLE+ARCADE;%3E+CODE+%2F+CREATE+%2F+DREAM+%2F+REPEAT;%3E+ようこそ+%E2%80%94+TOKYO+MIDNIGHT+RADIO" alt="Animated retro radio greeting" />
+
+<img src="https://img.shields.io/badge/◉_ON_AIR-83.5_FM-ff72c6?style=for-the-badge&labelColor=17152b" alt="On air 83.5 FM" />
+<img src="https://img.shields.io/badge/CLASS-FULLSTACK_ALCHEMIST-8deaff?style=for-the-badge&labelColor=17152b" alt="Fullstack alchemist" />
+<img src="https://img.shields.io/badge/BASE-INDONESIA-ffe6ba?style=for-the-badge&labelColor=17152b" alt="Indonesia" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&pause=900&color=FF6AD5&center=true&vCenter=true&width=780&lines=%3E+83.5+FM+%E2%80%A2+NOW+TUNING...;%3E+%E3%82%B7%E3%82%B9%E3%83%88%E3%83%83%E3%83%A0%E3%80%80%E3%82%AA%E3%83%B3%E3%83%A4%E3%83%B3+%E2%80%94+%E3%81%A8%E3%82%8A%E3%81%8D%E3%81%BF%E3%81%A7%E3%82%8D%E3%81%BF%E3%82%8D!;%3E+CODE+%0B+%B7+%0B+ANIME+%0B+%B7+%0B+CITYPOP+%0B+%E2%80%94+MIDNIGHT+MIX" alt="Typing" />
+**コードと夢の交差点 · Where code meets midnight dreams.**
 
-<br />
-
-<img src="https://img.shields.io/badge/STATUS-%E2%98%85+ONLINE-FF6AD5?style=for-the-badge&labelColor=1A0B2E" alt="Online" />
-<img src="https://img.shields.io/badge/CLASS-FULLSTACK%20ALCHEMIST-01CDFE?style=for-the-badge&labelColor=1A0B2E" alt="Class" />
-<img src="https://img.shields.io/badge/LEVELEND-Indonesia-B967FF?style=for-the-badge&labelColor=1A0B2E" alt="Zone" />
+*Developer · Creator · AI tinkerer · Anime & City Pop enjoyer*
 
 </div>
 
-<br />
+---
 
-## ▸ 8-BIT PROFILE
+<table>
+<tr>
+<td width="58%" valign="top">
+
+## 🎮 PLAYER PROFILE — プレイヤー情報
 
 ```text
-┌─────────────────────────────────────────────────────────────┐
-│  CHARACTER SELECT ─────────────────────────────── ▶ READY  │
-├─────────────────────────────────────────────────────────────┤
-│  NAME     : LumiaChuu a.k.a Ororaiss                       │
-│  CLASS    : Fullstack Alchemist / AI Mech Pilot            │
-│  LEVEL    : 1 → 99 (always leveling up)                    │
-│  WEAPON   : JavaScript · Kotlin · AI/LLM · CSS Sorcery    │
-│  HATRED   : Bugs that survive 3 AM ☕                      │
-│  BGM      : Plastic Love (83.5 FM)                         │
-│  STATUS   : (๑˃ᴗ˂)ﻭ  受けてらっしゃい!                     │
-└─────────────────────────────────────────────────────────────┘
+╭────────────────────────────────────╮
+│       CHARACTER DATABASE           │
+├────────────────────────────────────┤
+│ NAME    : LumiaChuu / Ororaiss     │
+│ CLASS   : Fullstack Alchemist      │
+│ ROLE    : AI Mech Pilot            │
+│ LEVEL   : 01 ━━━━━━━━━━━━━━━ 99    │
+│ GEAR    : JS · Kotlin · AI / LLM   │
+│ QUEST   : Build Lumi's world       │
+│ STATUS  : ONLINE / 受信中...        │
+╰────────────────────────────────────╯
 ```
 
-> 📻 *On air di 83.5 FM — tempatnya kode, anime, dan City Pop bertabrakan tengah malam.*
+</td>
+<td width="42%" valign="middle" align="center">
+
+### 🌸 CURRENT MOOD
+
+🌃 Tokyo after dark  
+☕ Coffee.exe running  
+📼 VHS signal stable  
+🎧 City Pop on repeat  
+✨ Making dreams real
 
 <br />
 
-## 📼 MIDNIGHT ALCHEMIST
+*「今夜も、コードを書こう。」*  
+*Let's write some code tonight.*
 
-Cassette tape masih berputar. Mixtape City Pop 80s yang bikin bug keliatan estetik.
+</td>
+</tr>
+</table>
 
-```
-    ___/|
-   /    |
-  ( 01  |  NOW SPINNING
-   \____/
-   |  |  ▸ Plastic Love — Mariya Takeuchi
-   \____/
-    \___/
-```
+> 📻 **83.5 FM — MIDNIGHT TRANSMISSION**
+>
+> Selamat datang di sudut internet kecilku. Di sini kode, anime, eksperimen AI, dan mimpi-mimpi tengah malam bertemu di bawah lampu neon Tokyo.
 
-<br />
+## ⚔️ QUEST LOG — メインクエスト
 
-## ⚔️ MAIN QUESTS
+| Quest | Mission | Status |
+|:--|:--|:--:|
+| 🧠 Training Arc | Explore Generative AI, LLMs & local inference | 🔄 |
+| 🚀 Main Quest | Build **Lumi**, an AI companion and its ecosystem | ⭐ |
+| 🛠️ Crafting | Turn curious ideas into useful apps and tools | 🔄 |
+| 🌸 Side Quest | Pixel art, anime aesthetics & retro game worlds | ♡ |
 
-- 🧠 **[TRAINING ARC]** Mastering the ancient scrolls of **Generative AI / LLM**
-- 🚀 **[MAIN QUEST]** Building **Lumi AI** & shipping the Lumi project line
-- 🌟 **[DRAGON HUNT]** Tracking emerging tech for the arsenal
-- 📺 **[SIDE QUEST]** Pixel RPGs, VHS aesthetics, and late-night keyboard combat
-
-<br />
-
-## 💾 CARTRIDGE ARCHIVE
-
-| 📼 CARTRIDGE | ⚙️ STACK | ✨ |
-| :--- | :--- | :--- |
-| **[LumiAI](https://github.com/LumiaChuu/LumiAI)** | `AI/LLM` | IDOL CHATBOT ✨ *(vault level: private)* |
-| **[Lumi-chan-llm](https://github.com/LumiaChuu/Lumi-chan-llm)** | `Kotlin · llama.cpp` | Offline LLM companion for Android |
-| **[lumi-rpg](https://github.com/LumiaChuu/lumi-rpg)** | `Phaser 3` | Pixel-art fantasy RPG starring Lumi |
-| **[OroraissNET](https://github.com/LumiaChuu/OroraissNET)** | `JS · Vercel` | Personal site 🌐 |
-| **[Haegel3D.github.io](https://github.com/LumiaChuu/Haegel3D.github.io)** | `3D/Web` | 3D simulation site |
-| **[LumiCONVENTER](https://github.com/LumiaChuu/LumiCONVENTER)** | `Tools` | Format converter 🔄 |
-
-<br />
-
-## 🏆 PLAYER STATS
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LumiaChuu&show_icons=true&hide_border=true&bg_color=1A0B2E&title_color=FF6AD5&icon_color=01CDFE&text_color=E0D7FF&rank_icon=github" height="170" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LumiaChuu&layout=compact&hide_border=true&bg_color=1A0B2E&title_color=01CDFE&text_color=E0D7FF" height="170" alt="langs" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LumiaChuu&hide_border=true&background=1A0B2E&ring=FF6AD5&fire=FFFB96&currStreakLabel=01CDFE&sideLabels=E0D7FF&dates=9D8EC7&currStreakNum=FFFB96&sideNums=FF6AD5" alt="streak" />
-</p>
-
-<br />
-
-## 📡 SIGNAL BOOST
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=LumiaChuu&style=for-the-badge&color=FF6AD5&label=LISTENERS" alt="visitors" />
-</p>
-
-<br />
+## 💾 CARTRIDGE COLLECTION — 開発プロジェクト
 
 <div align="center">
 
-<kbd>◀◀ REW</kbd> <kbd>▶ PLAY</kbd> <kbd>■ STOP</kbd> <kbd>▶▶ FF</kbd>
+| Cartridge | Tech | What it does |
+|:--|:--|:--|
+| [**Lumi-chan-llm**](https://github.com/LumiaChuu/Lumi-chan-llm) | `Kotlin · llama.cpp` | Offline AI companion for Android |
+| [**lumi-rpg**](https://github.com/LumiaChuu/lumi-rpg) | `Phaser 3` | Pixel-art fantasy RPG starring Lumi |
+| [**OroraissNET**](https://github.com/LumiaChuu/OroraissNET) | `JavaScript · Vercel` | Personal corner of the internet |
+| [**Haegel3D.github.io**](https://github.com/LumiaChuu/Haegel3D.github.io) | `3D · Web` | Interactive 3D simulations |
+| [**LumiCONVENTER**](https://github.com/LumiaChuu/LumiCONVENTER) | `Tools` | File format conversion utilities |
+| [**LumiAI**](https://github.com/LumiaChuu/LumiAI) | `AI · LLM` | Private AI project vault |
+
+</div>
+
+## 🧰 TECH ARSENAL — 使用技術
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,python,kotlin,java,cpp,git,github,docker&theme=dark" alt="Technology stack icons" />
+
+</div>
+
+## 📊 PLAYER STATS — ステータス
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=LumiaChuu&show_icons=true&hide_border=true&bg_color=17152b&title_color=ff72c6&icon_color=8deaff&text_color=f4eaff&rank_icon=github" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LumiaChuu&layout=compact&hide_border=true&bg_color=17152b&title_color=8deaff&text_color=f4eaff" height="170" alt="Top languages" />
 
 <br />
 
-<sub>Made with 💖 · ☕ · VHS tape by <b>LumiaChuu</b> — © 2026 Ororaiss · 83.5 FM</sub>
+<img src="https://streak-stats.demolab.com?user=LumiaChuu&hide_border=true&background=17152b&ring=ff72c6&fire=ffe6ba&currStreakLabel=8deaff&sideLabels=f4eaff&dates=aaa0c8&currStreakNum=ffe6ba&sideNums=ff72c6" alt="GitHub contribution streak" />
+
+</div>
+
+## 📡 RADIO SIGNAL — コンタクト
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=LumiaChuu&style=for-the-badge&color=ff72c6&label=RADIO+LISTENERS" alt="Profile visitors" />
+
+<br /><br />
+
+`◀◀ REWIND`　`▶ PLAY`　`■ STOP`　`▶▶ NEXT`
+
+**Thanks for tuning in!**
+
+またね — See you in the next transmission. 🌙
+
+<sub>Made with 💖, ☕, and a little 80s magic by <b>LumiaChuu</b> · © 2026 · 83.5 FM</sub>
 
 </div>

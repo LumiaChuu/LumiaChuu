@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11152f"/><stop offset=".58" stop-color="#30205a"/><stop offset="1" stop-color="#10152d"/></linearGradient>
+  <linearGradient id="neon" x2="1" y2="0"><stop stop-color="#ff72c6"/><stop offset="1" stop-color="#8deaff"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" fill="url(#sky)"/>
+<circle cx="1010" cy="82" r="48" fill="#ffe6ba" opacity=".9"/>
+<circle cx="1028" cy="68" r="48" fill="#29204e"/>
+<path d="M0 260 L0 218 48 218 48 180 90 180 90 234 132 234 132 158 176 158 176 228 214 228 214 194 258 194 258 242 305 242 305 168 352 168 352 220 400 220 400 144 445 144 445 230 500 230 500 180 548 180 548 240 590 240 590 190 634 190 634 235 680 235 680 165 730 165 730 230 778 230 778 198 824 198 824 245 870 245 870 176 920 176 920 230 970 230 970 196 1015 196 1015 240 1060 240 1060 176 1105 176 1105 225 1150 225 1150 190 1200 190 1200 360 0 360Z" fill="#171b3d" stroke="#7c6bd0" stroke-width="2"/>
+<g fill="#ff85d0" opacity=".9"><rect x="65" y="195" width="8" height="18"/><rect x="146" y="174" width="8" height="22"/><rect x="324" y="185" width="8" height="24"/><rect x="416" y="161" width="8" height="28"/><rect x="703" y="181" width="8" height="24"/><rect x="945" y="192" width="8" height="20"/><rect x="1080" y="192" width="8" height="23"/></g>
+<g fill="#8deaff" opacity=".85"><rect x="103" y="205" width="7" height="13"/><rect x="190" y="180" width="7" height="18"/><rect x="366" y="185" width="7" height="18"/><rect x="468" y="166" width="7" height="24"/><rect x="755" y="181" width="7" height="20"/><rect x="990" y="210" width="7" height="15"/><rect x="1130" y="204" width="7" height="18"/></g>
+<path d="M0 285 Q180 258 350 282 T700 280 T1200 270 V360 H0Z" fill="#0d1228"/>
+<g stroke="#ff82d2" stroke-width="2" fill="none" opacity=".85" filter="url(#glow)"><path d="M35 70h110v54H35z"/><path d="M1050 45h115v72h-115z"/><path d="M55 290h185v42H55z"/></g>
+<g fill="#ffd4ed" font-family="monospace"><text x="52" y="103" font-size="18">ルミちゃん ♡</text><text x="1067" y="75" font-size="15">またね…</text><text x="1067" y="98" font-size="15">夢をつづけよう</text><text x="75" y="317" font-size="14">83.5 FM • ON AIR</text></g>
+<g filter="url(#glow)"><text x="285" y="135" fill="#ff8bd8" font-family="cursive" font-size="76" font-style="italic">LumiaChuu</text><path d="M292 151 Q480 180 700 145" stroke="#ff8bd8" stroke-width="3" fill="none"/></g>
+<text x="300" y="205" fill="#f7eaff" font-family="monospace" font-size="25" letter-spacing="3">TOKYO MIDNIGHT RADIO 83.5 FM</text>
+<text x="305" y="245" fill="#8deaff" font-family="monospace" font-size="17">CODE  /  CREATE  /  DREAM  /  REPEAT</text>
+<g fill="#ffb5df" opacity=".95"><path d="M830 58q-18 -20 -28 0q10 20 28 0q18 -20 28 0q-10 20 -28 0Z"/><path d="M770 110q-14 -16 -22 0q8 16 22 0q14 -16 22 0q-8 16 -22 0Z"/><path d="M930 145q-14 -16 -22 0q8 16 22 0q14 -16 22 0q-8 16 -22 0Z"/></g>
+<g transform="translate(850 188)" stroke="#ff8bd8" stroke-width="3" fill="#24234d"><rect x="0" y="0" width="190" height="102" rx="12"/><rect x="14" y="14" width="162" height="74" rx="7" fill="#17172f"/><circle cx="55" cy="51" r="27" fill="none"/><circle cx="55" cy="51" r="8" fill="#8deaff"/><circle cx="137" cy="51" r="27" fill="none"/><circle cx="137" cy="51" r="8" fill="#8deaff"/><path d="M83 25h24M83 35h24" stroke="#ffe6ba"/></g>
+<g fill="#ffe6ba"><circle cx="260" cy="50" r="3"/><circle cx="730" cy="80" r="3"/><circle cx="785" cy="35" r="2"/><circle cx="500" cy="70" r="2"/><circle cx="1150" cy="150" r="3"/></g>
+</svg>
