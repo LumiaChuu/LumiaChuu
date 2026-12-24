@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/lumi-hero.png" width="360" alt="Lumi, pink twin-tailed anime girl with golden starry eyes, wearing her sailor-inspired outfit" />
+
 <img src="assets/tokyo-afterglow-terminal.svg" width="100%" alt="Ororaiss — Tokyo Afterglow Terminal retro Japan developer banner" />
 
 <img src="assets/lumia-midnight-radio.svg" width="100%" alt="Tokyo Midnight Radio 83.5 FM" />
