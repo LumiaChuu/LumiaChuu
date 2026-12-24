@@ -1,44 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+<title id="title">Lumi — Tokyo Midnight Radio mascot</title>
+<desc id="desc">A lavender-haired anime radio host with cat-ear headphones, a neon X hair clip, a pink jacket, a microphone and a tiny white cat, framed by a glowing Tokyo night skyline.</desc>
 <defs>
- <radialGradient id="bg"><stop stop-color="#3d286f"/><stop offset="1" stop-color="#11152f"/></radialGradient>
- <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#f0c9ff"/><stop offset=".48" stop-color="#ad8bff"/><stop offset="1" stop-color="#6951c7"/></linearGradient>
- <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff0ff"/><stop offset="1" stop-color="#ff8bd8"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <radialGradient id="night"><stop stop-color="#493078"/><stop offset=".62" stop-color="#211a48"/><stop offset="1" stop-color="#0b1028"/></radialGradient>
+ <linearGradient id="hair" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#fff0ff"/><stop offset=".3" stop-color="#d5b4ff"/><stop offset=".68" stop-color="#9b83f4"/><stop offset="1" stop-color="#6554ba"/></linearGradient>
+ <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb5e4"/><stop offset=".55" stop-color="#a66de0"/><stop offset="1" stop-color="#493a91"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#8deaff"/><stop offset="1" stop-color="#8e72ef"/></linearGradient>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
 </defs>
-<circle cx="320" cy="320" r="300" fill="url(#bg)" stroke="#ff82d2" stroke-width="8"/>
-<circle cx="320" cy="320" r="282" fill="none" stroke="#8deaff" stroke-width="2" stroke-dasharray="5 13" opacity=".8"/>
-<g fill="#ffb5df"><path d="M100 145q-18-23-30 0q12 23 30 0q18-23 30 0q-12 23-30 0Z"/><path d="M510 180q-15-20-26 0q11 20 26 0q15-20 26 0q-11 20-26 0Z"/><path d="M115 450q-15-20-26 0q11 20 26 0q15-20 26 0q-11 20-26 0Z"/></g>
-<g transform="translate(0 12)">
-<!-- hair back and cat ears -->
-<path d="M155 278L115 105Q180 104 236 180L250 90Q325 145 355 190Q438 110 516 126L466 290Z" fill="url(#hair)" stroke="#f4d9ff" stroke-width="9" stroke-linejoin="round"/>
-<path d="M145 143L202 182L166 191Z" fill="#ff8bd8"/><path d="M435 170L488 153L463 205Z" fill="#ff8bd8"/>
-<!-- headset band -->
-<path d="M140 324Q120 95 322 95Q520 95 500 325" fill="none" stroke="#17152b" stroke-width="27"/>
-<path d="M140 324Q120 95 322 95Q520 95 500 325" fill="none" stroke="#8deaff" stroke-width="5"/>
-<!-- hair body -->
-<path d="M142 315Q120 188 220 154Q280 95 371 145Q487 156 500 278Q520 390 460 492L424 420L402 535L345 464L303 548L255 464L205 523L196 414L154 465Q110 395 142 315Z" fill="url(#hair)" stroke="#f5dfff" stroke-width="8"/>
-<!-- face -->
-<path d="M205 255Q220 174 322 174Q425 174 439 268L422 365Q395 438 321 440Q244 436 218 365Z" fill="#ffe1ed" stroke="#a985e8" stroke-width="6"/>
-<!-- bangs -->
-<path d="M151 290Q151 171 259 144Q350 105 431 170Q480 214 469 292Q420 248 397 202Q365 270 323 282Q332 224 320 202Q276 272 214 286L212 245Q190 277 151 290Z" fill="url(#hair)" stroke="#f5dfff" stroke-width="7" stroke-linejoin="round"/>
-<!-- hair clip X -->
-<g stroke="#ff68c5" stroke-width="13" stroke-linecap="round" filter="url(#glow)"><path d="M390 193l38 38M428 193l-38 38"/></g>
-<!-- eyes -->
-<ellipse cx="270" cy="326" rx="27" ry="37" fill="#fff"/><ellipse cx="374" cy="326" rx="27" ry="37" fill="#fff"/>
-<ellipse cx="274" cy="334" rx="17" ry="27" fill="#7658d8"/><ellipse cx="370" cy="334" rx="17" ry="27" fill="#7658d8"/>
-<ellipse cx="278" cy="324" rx="8" ry="13" fill="#fff"/><ellipse cx="374" cy="324" rx="8" ry="13" fill="#fff"/>
-<path d="M245 288q25-20 49 0M348 288q25-20 50 0" fill="none" stroke="#59428f" stroke-width="9" stroke-linecap="round"/>
-<path d="M309 369q13 13 26 0" fill="none" stroke="#c75d91" stroke-width="6" stroke-linecap="round"/>
-<ellipse cx="238" cy="369" rx="22" ry="10" fill="#ff9cbd" opacity=".6"/><ellipse cx="405" cy="369" rx="22" ry="10" fill="#ff9cbd" opacity=".6"/>
-<!-- headphones -->
-<g stroke="#17152b" stroke-width="9"><rect x="105" y="285" width="66" height="126" rx="28" fill="#242044"/><rect x="469" y="285" width="66" height="126" rx="28" fill="#242044"/></g>
-<g fill="#ff72c6" stroke="#8deaff" stroke-width="5"><circle cx="138" cy="348" r="22"/><circle cx="502" cy="348" r="22"/></g>
-<path d="M127 348h22m-11-11v22M491 348h22m-11-11v22" stroke="#fff" stroke-width="4"/>
-<!-- collar and shoulders -->
-<path d="M180 492Q225 438 320 438Q415 438 460 492L500 570H140Z" fill="#242044" stroke="#ff8bd8" stroke-width="8"/>
-<path d="M274 449l46 60 46-60" fill="#fff0ff" stroke="#8deaff" stroke-width="6"/>
-<path d="M320 496l-20 32 20 26 20-26Z" fill="#ff72c6"/>
+<rect width="800" height="800" rx="64" fill="url(#night)"/>
+<circle cx="400" cy="365" r="285" fill="#a45fff" opacity=".14" filter="url(#soft)"/>
+<circle cx="400" cy="365" r="337" fill="none" stroke="#ff79d5" stroke-width="3" opacity=".8"/>
+<circle cx="400" cy="365" r="321" fill="none" stroke="#8deaff" stroke-width="2" stroke-dasharray="3 14" opacity=".8"/>
+<!-- distant Tokyo skyline -->
+<g opacity=".78" fill="#151c48" stroke="#8a68e9" stroke-width="3">
+ <path d="M35 540V390h55v-70h48v220M130 540V420h52v-95h55v215M610 540V400h45v-85h60v225M690 540V365h40v-50h42v225"/>
+ <path d="M270 540V420h45v-80h35v200M470 540V400h45v-75h38v215"/>
 </g>
-<g transform="translate(420 440)"><circle cx="70" cy="70" r="72" fill="#f7eaff" stroke="#ff8bd8" stroke-width="6"/><path d="M19 40L25 0L57 29Q73 20 88 29L120 0L123 45Q145 103 73 126Q0 112 19 40Z" fill="#fff" stroke="#b99af0" stroke-width="5"/><path d="M31 18L49 39L28 42ZM111 18L91 39L115 42Z" fill="#ff9dcf"/><path d="M48 70q8 10 16 0m19 0q8 10 16 0M72 85q8 9 16 0" stroke="#9a68aa" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="47" cy="83" r="8" fill="#ff9fc4"/><circle cx="108" cy="83" r="8" fill="#ff9fc4"/></g>
-<text x="320" y="600" fill="#fff0ff" font-family="monospace" font-size="25" text-anchor="middle" letter-spacing="4">LUMI • 83.5 FM</text>
+<g fill="#ff8bd8" opacity=".9"><path d="M62 420h12v22H62zm30-50h12v20H92zm44 84h12v20h-12zm51-65h12v22h-12zm445 42h12v22h-12zm49-83h12v20h-12zm44 61h12v22h-12z"/></g>
+<!-- Tokyo tower -->
+<g filter="url(#glow)" stroke="#ff80d9" fill="none" stroke-width="6"><path d="M400 105L350 475M400 105l50 370M365 365h70M376 275h48M386 190h28M355 475h90M400 105v-38"/><path d="M367 350l66 0M377 260h46"/></g>
+<!-- stars and sakura -->
+<g fill="#fff0ff" filter="url(#glow)"><path d="M150 170l8 23 23 8-23 8-8 23-8-23-23-8 23-8z"/><path d="M650 210l6 17 17 6-17 6-6 17-6-17-17-6 17-6z"/><circle cx="225" cy="275" r="4"/><circle cx="580" cy="145" r="5"/><circle cx="650" cy="420" r="4"/></g>
+<g transform="translate(115 300)" fill="#ff9dd9" opacity=".95"><circle r="9"/><ellipse cy="-23" ry="16" rx="9"/><ellipse cy="23" ry="16" rx="9"/><ellipse cx="-23" rx="16" ry="9"/><ellipse cx="23" rx="16" ry="9"/></g>
+<g transform="translate(670 315)" fill="#ff9dd9" opacity=".95"><circle r="8"/><ellipse cy="-20" ry="14" rx="8"/><ellipse cy="20" ry="14" rx="8"/><ellipse cx="-20" rx="14" ry="8"/><ellipse cx="20" rx="14" ry="8"/></g>
+<!-- character body -->
+<path d="M190 720Q200 590 275 540Q330 510 400 510Q480 510 535 550Q600 610 610 720Z" fill="url(#coat)" stroke="#f5d8ff" stroke-width="8"/>
+<path d="M310 525l90 105 90-105 45 195H265Z" fill="#241d4d" stroke="#8deaff" stroke-width="5"/>
+<path d="M360 570l40 62 40-62-40 100Z" fill="#fff0ff" stroke="#ff8bd8" stroke-width="5"/>
+<path d="M400 642l-22 31 22 35 22-35Z" fill="#ff79d5" filter="url(#glow)"/>
+<!-- hair back -->
+<path d="M215 365Q190 170 330 125Q470 65 575 205Q640 300 580 535L520 620 480 510 420 610 360 520 300 610 270 500 220 560Q170 465 215 365Z" fill="url(#hair)" stroke="#f7e8ff" stroke-width="9"/>
+<!-- cat ears -->
+<path d="M238 240L205 95Q285 105 337 190L360 80Q430 125 466 194Q535 105 620 135L570 300Z" fill="url(#hair)" stroke="#f7e8ff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M230 145l62 62-43-4zm315 18l47-11-35 69z" fill="#ff9fd8"/>
+<!-- headset band -->
+<path d="M210 375Q170 110 400 95Q630 110 590 375" fill="none" stroke="#17152f" stroke-width="32"/>
+<path d="M210 375Q170 110 400 95Q630 110 590 375" fill="none" stroke="#8deaff" stroke-width="6" filter="url(#glow)"/>
+<!-- face -->
+<path d="M270 300Q280 205 400 200Q520 205 530 310L510 430Q485 510 400 520Q315 510 290 430Z" fill="#ffe5f0" stroke="#a98ae7" stroke-width="7"/>
+<!-- bangs -->
+<path d="M215 360Q210 215 320 165Q440 100 535 205Q590 265 565 370Q505 330 470 245Q430 330 380 345Q390 270 375 240Q330 330 260 350L265 300Q245 340 215 360Z" fill="url(#hair)" stroke="#f7e8ff" stroke-width="8" stroke-linejoin="round"/>
+<!-- side locks -->
+<path d="M260 300Q215 420 255 590L305 525 305 420M535 300Q585 430 545 590L495 525 500 420" fill="url(#hair)" stroke="#f7e8ff" stroke-width="7"/>
+<!-- eyes -->
+<path d="M320 380q34-36 67 0q-31 66-67 0M414 380q34-36 67 0q-31 66-67 0" fill="#fff"/>
+<ellipse cx="354" cy="382" rx="19" ry="31" fill="#7658dc"/><ellipse cx="448" cy="382" rx="19" ry="31" fill="#7658dc"/>
+<ellipse cx="359" cy="370" rx="8" ry="12" fill="#fff"/><ellipse cx="453" cy="370" rx="8" ry="12" fill="#fff"/>
+<path d="M316 345q35-28 72-2M410 343q35-28 72 0" fill="none" stroke="#59428f" stroke-width="10" stroke-linecap="round"/>
+<path d="M382 445q18 19 36 0" fill="none" stroke="#c75d91" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="300" cy="432" rx="25" ry="12" fill="#ff9cbd" opacity=".65"/><ellipse cx="500" cy="432" rx="25" ry="12" fill="#ff9cbd" opacity=".65"/>
+<!-- X hairpin -->
+<g stroke="#ff62c8" stroke-width="15" stroke-linecap="round" filter="url(#glow)"><path d="M485 245l48 48M533 245l-48 48"/></g>
+<!-- headphones -->
+<g stroke="#15142d" stroke-width="10"><rect x="170" y="350" width="80" height="145" rx="34" fill="#242044"/><rect x="550" y="350" width="80" height="145" rx="34" fill="#242044"/></g>
+<g fill="#ff72c6" stroke="#8deaff" stroke-width="6" filter="url(#glow)"><circle cx="210" cy="422" r="28"/><circle cx="590" cy="422" r="28"/></g>
+<g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M194 422h32m-16-16v32M574 422h32m-16-16v32"/></g>
+<!-- microphone -->
+<g transform="translate(585 540) rotate(18)"><rect x="-23" y="-80" width="46" height="105" rx="23" fill="#242044" stroke="url(#metal)" stroke-width="7"/><path d="M-17-43h34M-17-28h34M-17-13h34" stroke="#ff8bd8" stroke-width="5"/><path d="M0 25v35m-30-3q30 45 60 0" fill="none" stroke="#8deaff" stroke-width="7" stroke-linecap="round"/></g>
+<!-- little cat companion -->
+<g transform="translate(110 555)"><ellipse cx="85" cy="105" rx="78" ry="66" fill="#fff5ff" stroke="#b99af0" stroke-width="7"/><path d="M25 78L28 8 78 48Q100 35 122 48L164 8 156 90" fill="#fff5ff" stroke="#b99af0" stroke-width="7" stroke-linejoin="round"/><path d="M43 35l26 27-30 1zm97 0-25 27 30 1z" fill="#ff9fcf"/><path d="M52 103q14 17 28 0m27 0q14 17 28 0M91 119q10 12 20 0" fill="none" stroke="#8d69b8" stroke-width="5" stroke-linecap="round"/><ellipse cx="48" cy="122" rx="12" ry="7" fill="#ff9fcf"/><ellipse cx="148" cy="122" rx="12" ry="7" fill="#ff9fcf"/></g>
+<!-- title plaque -->
+<rect x="205" y="700" width="390" height="58" rx="20" fill="#17152f" stroke="#ff82d2" stroke-width="3"/>
+<text x="400" y="738" fill="#fff0ff" font-family="monospace" font-size="26" font-weight="bold" text-anchor="middle" letter-spacing="4">LUMI • 83.5 FM</text>
 </svg>
