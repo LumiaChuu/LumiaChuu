@@ -41,6 +41,12 @@
 </td>
 <td width="42%" valign="middle" align="center">
 
+### 🌸 MEET LUMI — ルミちゃん
+
+<img src="assets/lumi-mascot.svg" width="190" alt="Lumi, the lavender-haired Tokyo Midnight Radio mascot" />
+
+**Lumi** — your midnight radio companion.
+
 ### 🌸 CURRENT MOOD
 
 🌃 Tokyo after dark  

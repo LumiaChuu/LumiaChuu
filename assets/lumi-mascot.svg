@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#3d286f"/><stop offset="1" stop-color="#11152f"/></radialGradient>
+ <linearGradient id="hair" x2="1" y2="1"><stop stop-color="#f0c9ff"/><stop offset=".48" stop-color="#ad8bff"/><stop offset="1" stop-color="#6951c7"/></linearGradient>
+ <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff0ff"/><stop offset="1" stop-color="#ff8bd8"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="320" cy="320" r="300" fill="url(#bg)" stroke="#ff82d2" stroke-width="8"/>
+<circle cx="320" cy="320" r="282" fill="none" stroke="#8deaff" stroke-width="2" stroke-dasharray="5 13" opacity=".8"/>
+<g fill="#ffb5df"><path d="M100 145q-18-23-30 0q12 23 30 0q18-23 30 0q-12 23-30 0Z"/><path d="M510 180q-15-20-26 0q11 20 26 0q15-20 26 0q-11 20-26 0Z"/><path d="M115 450q-15-20-26 0q11 20 26 0q15-20 26 0q-11 20-26 0Z"/></g>
+<g transform="translate(0 12)">
+<!-- hair back and cat ears -->
+<path d="M155 278L115 105Q180 104 236 180L250 90Q325 145 355 190Q438 110 516 126L466 290Z" fill="url(#hair)" stroke="#f4d9ff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M145 143L202 182L166 191Z" fill="#ff8bd8"/><path d="M435 170L488 153L463 205Z" fill="#ff8bd8"/>
+<!-- headset band -->
+<path d="M140 324Q120 95 322 95Q520 95 500 325" fill="none" stroke="#17152b" stroke-width="27"/>
+<path d="M140 324Q120 95 322 95Q520 95 500 325" fill="none" stroke="#8deaff" stroke-width="5"/>
+<!-- hair body -->
+<path d="M142 315Q120 188 220 154Q280 95 371 145Q487 156 500 278Q520 390 460 492L424 420L402 535L345 464L303 548L255 464L205 523L196 414L154 465Q110 395 142 315Z" fill="url(#hair)" stroke="#f5dfff" stroke-width="8"/>
+<!-- face -->
+<path d="M205 255Q220 174 322 174Q425 174 439 268L422 365Q395 438 321 440Q244 436 218 365Z" fill="#ffe1ed" stroke="#a985e8" stroke-width="6"/>
+<!-- bangs -->
+<path d="M151 290Q151 171 259 144Q350 105 431 170Q480 214 469 292Q420 248 397 202Q365 270 323 282Q332 224 320 202Q276 272 214 286L212 245Q190 277 151 290Z" fill="url(#hair)" stroke="#f5dfff" stroke-width="7" stroke-linejoin="round"/>
+<!-- hair clip X -->
+<g stroke="#ff68c5" stroke-width="13" stroke-linecap="round" filter="url(#glow)"><path d="M390 193l38 38M428 193l-38 38"/></g>
+<!-- eyes -->
+<ellipse cx="270" cy="326" rx="27" ry="37" fill="#fff"/><ellipse cx="374" cy="326" rx="27" ry="37" fill="#fff"/>
+<ellipse cx="274" cy="334" rx="17" ry="27" fill="#7658d8"/><ellipse cx="370" cy="334" rx="17" ry="27" fill="#7658d8"/>
+<ellipse cx="278" cy="324" rx="8" ry="13" fill="#fff"/><ellipse cx="374" cy="324" rx="8" ry="13" fill="#fff"/>
+<path d="M245 288q25-20 49 0M348 288q25-20 50 0" fill="none" stroke="#59428f" stroke-width="9" stroke-linecap="round"/>
+<path d="M309 369q13 13 26 0" fill="none" stroke="#c75d91" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="238" cy="369" rx="22" ry="10" fill="#ff9cbd" opacity=".6"/><ellipse cx="405" cy="369" rx="22" ry="10" fill="#ff9cbd" opacity=".6"/>
+<!-- headphones -->
+<g stroke="#17152b" stroke-width="9"><rect x="105" y="285" width="66" height="126" rx="28" fill="#242044"/><rect x="469" y="285" width="66" height="126" rx="28" fill="#242044"/></g>
+<g fill="#ff72c6" stroke="#8deaff" stroke-width="5"><circle cx="138" cy="348" r="22"/><circle cx="502" cy="348" r="22"/></g>
+<path d="M127 348h22m-11-11v22M491 348h22m-11-11v22" stroke="#fff" stroke-width="4"/>
+<!-- collar and shoulders -->
+<path d="M180 492Q225 438 320 438Q415 438 460 492L500 570H140Z" fill="#242044" stroke="#ff8bd8" stroke-width="8"/>
+<path d="M274 449l46 60 46-60" fill="#fff0ff" stroke="#8deaff" stroke-width="6"/>
+<path d="M320 496l-20 32 20 26 20-26Z" fill="#ff72c6"/>
+</g>
+<g transform="translate(420 440)"><circle cx="70" cy="70" r="72" fill="#f7eaff" stroke="#ff8bd8" stroke-width="6"/><path d="M19 40L25 0L57 29Q73 20 88 29L120 0L123 45Q145 103 73 126Q0 112 19 40Z" fill="#fff" stroke="#b99af0" stroke-width="5"/><path d="M31 18L49 39L28 42ZM111 18L91 39L115 42Z" fill="#ff9dcf"/><path d="M48 70q8 10 16 0m19 0q8 10 16 0M72 85q8 9 16 0" stroke="#9a68aa" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="47" cy="83" r="8" fill="#ff9fc4"/><circle cx="108" cy="83" r="8" fill="#ff9fc4"/></g>
+<text x="320" y="600" fill="#fff0ff" font-family="monospace" font-size="25" text-anchor="middle" letter-spacing="4">LUMI • 83.5 FM</text>
+</svg>
