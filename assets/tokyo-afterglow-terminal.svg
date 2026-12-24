@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">ORORAISS — Tokyo Afterglow Terminal</title>
+  <desc id="desc">A custom retro Japanese computer terminal with a pixel skyline, rising sun, radio signal and warm CRT glow.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#17152b"/><stop offset="1" stop-color="#29213d"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ff9c9c"/><stop offset="1" stop-color="#ff72c6"/></linearGradient>
+    <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H4" stroke="#fff" stroke-opacity=".07"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="#0e0d1b"/>
+  <rect x="12" y="12" width="1176" height="336" rx="18" fill="url(#bg)" stroke="#ff72c6" stroke-width="2"/>
+  <path d="M30 62H1170M30 300H1170" stroke="#8deaff" stroke-opacity=".35"/>
+  <g font-family="monospace" fill="#8deaff" font-size="13" letter-spacing="3">
+    <text x="48" y="43">ORORAISS NETWORK // EST. 2025</text>
+    <text x="1150" y="43" text-anchor="end">TOKYO • 23:85 JST</text>
+  </g>
+  <g opacity=".95">
+    <circle cx="895" cy="164" r="91" fill="url(#sun)" filter="url(#glow)"/>
+    <path d="M804 164H986M815 194H975M835 224H955M870 254H920" stroke="#29213d" stroke-width="7"/>
+    <path d="M785 270L810 245V270H840V218H868V270H900V235H930V270H958V205H985V270H1018V185H1045V270H1080V230H1108V270H1160V300H785Z" fill="#111426" stroke="#8deaff" stroke-width="2"/>
+    <path d="M785 285H1160" stroke="#ff72c6" stroke-width="3"/>
+    <g fill="#ffe6ba"><path d="M824 258h7v7h-7zM852 235h7v7h-7zM911 250h7v7h-7zM968 224h7v7h-7zM1030 202h7v7h-7zM1090 246h7v7h-7z"/></g>
+  </g>
+  <g font-family="monospace" filter="url(#glow)">
+    <text x="62" y="133" fill="#ffe6ba" font-size="20" letter-spacing="5">MIDNIGHT BUILD SESSION</text>
+    <text x="58" y="194" fill="#fff1e6" font-size="62" font-weight="bold" letter-spacing="2">HELLO, WORLD.</text>
+    <text x="62" y="230" fill="#ff72c6" font-size="23" letter-spacing="4">コードを書こう。夢をつくろう。</text>
+    <text x="62" y="274" fill="#8deaff" font-size="16" letter-spacing="2">[ AI / FULL-STACK / EXPERIMENTAL CREATION ]</text>
+  </g>
+  <g fill="none" stroke="#ff72c6" stroke-width="2" opacity=".9">
+    <path d="M64 310h18l8-10 8 20 8-10h24"/>
+    <path d="M150 310h10m8 0h10m8 0h10"/>
+    <path d="M1100 88q20 20 0 40m12-52q34 34 0 68m12-82q48 48 0 96"/>
+  </g>
+  <rect x="12" y="12" width="1176" height="336" rx="18" fill="url(#scan)" pointer-events="none"/>
+</svg>
