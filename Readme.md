@@ -45,7 +45,6 @@
 </td>
 <td width="45%" align="center">
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW1rNnJ2YzQ1N2R2N3lqZ3F0a3V3dG9tY3B1aGJtZ3V6dGZ4dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/13HgwGs oraz" width="1" alt="" />
 
 **CURRENT MOOD**
 
